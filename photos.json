@@ -4,109 +4,109 @@
  "intro": "Portraits, street fashion and documentary work. Part of an anthem and a hope for our future as one people on this incredible planet.",
  "email": "",
  "instagram": "",
- "cover": "photos/dscf1514.jpg",
+ "cover": "dscf1514.jpg",
  "albums": [
   {
    "id": "street-fashion",
    "title": "Street Fashion",
    "place": "Ithaca, NY",
-   "cover": "photos/dscf7839.jpg",
+   "cover": "dscf7839.jpg",
    "coverPos": "50% 45%",
    "photos": [
     {
-     "src": "photos/dscf7839.jpg",
-     "thumb": "photos/dscf7839-t.jpg",
+     "src": "dscf7839.jpg",
+     "thumb": "dscf7839-t.jpg",
      "w": 2200,
      "h": 1467,
      "alt": "Two models on wooden chairs against a black wall"
     },
     {
-     "src": "photos/dscf7348.jpg",
-     "thumb": "photos/dscf7348-t.jpg",
+     "src": "dscf7348.jpg",
+     "thumb": "dscf7348-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Three models in an empty warehouse"
     },
     {
-     "src": "photos/dscf6250-3.jpg",
-     "thumb": "photos/dscf6250-3-t.jpg",
+     "src": "dscf6250-3.jpg",
+     "thumb": "dscf6250-3-t.jpg",
      "w": 2200,
      "h": 1466,
      "alt": "Portrait in purple sunglasses and gold hoops"
     },
     {
-     "src": "photos/dscf7065.jpg",
-     "thumb": "photos/dscf7065-t.jpg",
+     "src": "dscf7065.jpg",
+     "thumb": "dscf7065-t.jpg",
      "w": 1365,
      "h": 2048,
      "alt": "Model in a brown zip hoodie, hand in hair"
     },
     {
-     "src": "photos/dscf7170-2.jpg",
-     "thumb": "photos/dscf7170-2-t.jpg",
+     "src": "dscf7170-2.jpg",
+     "thumb": "dscf7170-2-t.jpg",
      "w": 1466,
      "h": 2200,
      "alt": "Model in a long black coat by warehouse windows"
     },
     {
-     "src": "photos/dscf7394-2.jpg",
-     "thumb": "photos/dscf7394-2-t.jpg",
+     "src": "dscf7394-2.jpg",
+     "thumb": "dscf7394-2-t.jpg",
      "w": 2200,
      "h": 1467,
      "alt": "Skateboarder mid-trick in a warehouse"
     },
     {
-     "src": "photos/dscf7174.jpg",
-     "thumb": "photos/dscf7174-t.jpg",
+     "src": "dscf7174.jpg",
+     "thumb": "dscf7174-t.jpg",
      "w": 1365,
      "h": 2048,
      "alt": "Back of a cream sweater with a red lip print"
     },
     {
-     "src": "photos/dscf7404.jpg",
-     "thumb": "photos/dscf7404-t.jpg",
+     "src": "dscf7404.jpg",
+     "thumb": "dscf7404-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Portrait with a cigarette in a sleeveless hoodie"
     },
     {
-     "src": "photos/dscf7288.jpg",
-     "thumb": "photos/dscf7288-t.jpg",
+     "src": "dscf7288.jpg",
+     "thumb": "dscf7288-t.jpg",
      "w": 2200,
      "h": 1467,
      "alt": "Three models seated by tall windows"
     },
     {
-     "src": "photos/dscf7287.jpg",
-     "thumb": "photos/dscf7287-t.jpg",
+     "src": "dscf7287.jpg",
+     "thumb": "dscf7287-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Model holding a skateboard behind his back"
     },
     {
-     "src": "photos/dscf7879.jpg",
-     "thumb": "photos/dscf7879-t.jpg",
+     "src": "dscf7879.jpg",
+     "thumb": "dscf7879-t.jpg",
      "w": 1466,
      "h": 2200,
      "alt": "Office scene with a red track jacket and a phone call"
     },
     {
-     "src": "photos/dscf7157.jpg",
-     "thumb": "photos/dscf7157-t.jpg",
+     "src": "dscf7157.jpg",
+     "thumb": "dscf7157-t.jpg",
      "w": 1365,
      "h": 2048,
      "alt": "Portrait in a cream mohair sweater"
     },
     {
-     "src": "photos/dscf7191.jpg",
-     "thumb": "photos/dscf7191-t.jpg",
+     "src": "dscf7191.jpg",
+     "thumb": "dscf7191-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Model crouching on a concrete floor"
     },
     {
-     "src": "photos/dscf7135.jpg",
-     "thumb": "photos/dscf7135-t.jpg",
+     "src": "dscf7135.jpg",
+     "thumb": "dscf7135-t.jpg",
      "w": 1365,
      "h": 2048,
      "alt": "Back of a brown hoodie with gold lettering"
@@ -117,89 +117,89 @@
    "id": "seen-without-knowing",
    "title": "Seen Without Knowing",
    "place": "Candid moments",
-   "cover": "photos/dscf0751-2.jpg",
+   "cover": "dscf0751-2.jpg",
    "coverPos": "50% 62%",
    "photos": [
     {
-     "src": "photos/dscf0751-2.jpg",
-     "thumb": "photos/dscf0751-2-t.jpg",
+     "src": "dscf0751-2.jpg",
+     "thumb": "dscf0751-2-t.jpg",
      "w": 2200,
      "h": 1619,
      "alt": "Man on a bench beneath sea-grape trees"
     },
     {
-     "src": "photos/dscf0472.jpg",
-     "thumb": "photos/dscf0472-t.jpg",
+     "src": "dscf0472.jpg",
+     "thumb": "dscf0472-t.jpg",
      "w": 2200,
      "h": 1466,
      "alt": "Two men fixing an outboard motor among coconut boats"
     },
     {
-     "src": "photos/dscf0896.jpg",
-     "thumb": "photos/dscf0896-t.jpg",
+     "src": "dscf0896.jpg",
+     "thumb": "dscf0896-t.jpg",
      "w": 1466,
      "h": 2200,
      "alt": "Woman with curly hair looking out a window"
     },
     {
-     "src": "photos/dscf8741.jpg",
-     "thumb": "photos/dscf8741-t.jpg",
+     "src": "dscf8741.jpg",
+     "thumb": "dscf8741-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Woman smiling, looking away"
     },
     {
-     "src": "photos/dscf1720-2.jpg",
-     "thumb": "photos/dscf1720-2-t.jpg",
+     "src": "dscf1720-2.jpg",
+     "thumb": "dscf1720-2-t.jpg",
      "w": 1693,
      "h": 2048,
      "alt": "Hand reaching into a basket of red peppers"
     },
     {
-     "src": "photos/dscf1514.jpg",
-     "thumb": "photos/dscf1514-t.jpg",
+     "src": "dscf1514.jpg",
+     "thumb": "dscf1514-t.jpg",
      "w": 2048,
      "h": 1365,
      "alt": "Crowd at an open-air market under the trees"
     },
     {
-     "src": "photos/dscf8678-2.jpg",
-     "thumb": "photos/dscf8678-2-t.jpg",
+     "src": "dscf8678-2.jpg",
+     "thumb": "dscf8678-2-t.jpg",
      "w": 1994,
      "h": 2200,
      "alt": "Men talking on a bench beside a market stall"
     },
     {
-     "src": "photos/dscf1212-2.jpg",
-     "thumb": "photos/dscf1212-2-t.jpg",
+     "src": "dscf1212-2.jpg",
+     "thumb": "dscf1212-2-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Portrait with hands framing the face"
     },
     {
-     "src": "photos/dscf1859.jpg",
-     "thumb": "photos/dscf1859-t.jpg",
+     "src": "dscf1859.jpg",
+     "thumb": "dscf1859-t.jpg",
      "w": 1873,
      "h": 2200,
      "alt": "Men repairing a painted wooden boat"
     },
     {
-     "src": "photos/dscf9440.jpg",
-     "thumb": "photos/dscf9440-t.jpg",
+     "src": "dscf9440.jpg",
+     "thumb": "dscf9440-t.jpg",
      "w": 2200,
      "h": 1467,
      "alt": "Smiling man in sunglasses in a car"
     },
     {
-     "src": "photos/dscf1092-2.jpg",
-     "thumb": "photos/dscf1092-2-t.jpg",
+     "src": "dscf1092-2.jpg",
+     "thumb": "dscf1092-2-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Cook at a food stall at night"
     },
     {
-     "src": "photos/dscf6849.jpg",
-     "thumb": "photos/dscf6849-t.jpg",
+     "src": "dscf6849.jpg",
+     "thumb": "dscf6849-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Dancing at a reception"
@@ -210,61 +210,61 @@
    "id": "our-land",
    "title": "Our Land",
    "place": "Guyana",
-   "cover": "photos/dscf1427.jpg",
+   "cover": "dscf1427.jpg",
    "coverPos": "50% 55%",
    "photos": [
     {
-     "src": "photos/dscf1427.jpg",
-     "thumb": "photos/dscf1427-t.jpg",
+     "src": "dscf1427.jpg",
+     "thumb": "dscf1427-t.jpg",
      "w": 2200,
      "h": 1466,
      "alt": "Mining pit and pond below forested hills"
     },
     {
-     "src": "photos/dscf9248.jpg",
-     "thumb": "photos/dscf9248-t.jpg",
+     "src": "dscf9248.jpg",
+     "thumb": "dscf9248-t.jpg",
      "w": 2200,
      "h": 1466,
      "alt": "Eroded mound with two figures on the ridge"
     },
     {
-     "src": "photos/dscf1640.jpg",
-     "thumb": "photos/dscf1640-t.jpg",
+     "src": "dscf1640.jpg",
+     "thumb": "dscf1640-t.jpg",
      "w": 2200,
      "h": 1467,
      "alt": "Ferry docked on a brown river"
     },
     {
-     "src": "photos/dscf8682-2.jpg",
-     "thumb": "photos/dscf8682-2-t.jpg",
+     "src": "dscf8682-2.jpg",
+     "thumb": "dscf8682-2-t.jpg",
      "w": 1776,
      "h": 2200,
      "alt": "White wooden cathedral behind power lines"
     },
     {
-     "src": "photos/dscf8711.jpg",
-     "thumb": "photos/dscf8711-t.jpg",
+     "src": "dscf8711.jpg",
+     "thumb": "dscf8711-t.jpg",
      "w": 2200,
      "h": 1467,
      "alt": "Felled logs beneath a lone tree"
     },
     {
-     "src": "photos/dscf1741-2.jpg",
-     "thumb": "photos/dscf1741-2-t.jpg",
+     "src": "dscf1741-2.jpg",
+     "thumb": "dscf1741-2-t.jpg",
      "w": 2200,
      "h": 1467,
      "alt": "Rice mill across a green paddy"
     },
     {
-     "src": "photos/dscf9322-2.jpg",
-     "thumb": "photos/dscf9322-2-t.jpg",
+     "src": "dscf9322-2.jpg",
+     "thumb": "dscf9322-2-t.jpg",
      "w": 2200,
      "h": 1467,
      "alt": "Bird soaring over a rocky hill"
     },
     {
-     "src": "photos/dscf1657.jpg",
-     "thumb": "photos/dscf1657-t.jpg",
+     "src": "dscf1657.jpg",
+     "thumb": "dscf1657-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Statue seen through a golden gate"
@@ -275,68 +275,68 @@
    "id": "impact",
    "title": "Impact",
    "place": "Portraits",
-   "cover": "photos/dscf1588.jpg",
+   "cover": "dscf1588.jpg",
    "coverPos": "50% 32%",
    "photos": [
     {
-     "src": "photos/dscf1588.jpg",
-     "thumb": "photos/dscf1588-t.jpg",
+     "src": "dscf1588.jpg",
+     "thumb": "dscf1588-t.jpg",
      "w": 1466,
      "h": 2200,
      "alt": "Woman in a red floral top in golden light"
     },
     {
-     "src": "photos/dscf8755.jpg",
-     "thumb": "photos/dscf8755-t.jpg",
+     "src": "dscf8755.jpg",
+     "thumb": "dscf8755-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Man making a call-me sign"
     },
     {
-     "src": "photos/dscf1417-2.jpg",
-     "thumb": "photos/dscf1417-2-t.jpg",
+     "src": "dscf1417-2.jpg",
+     "thumb": "dscf1417-2-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Boy in a blue shirt holding a toy rifle"
     },
     {
-     "src": "photos/dscf1134.jpg",
-     "thumb": "photos/dscf1134-t.jpg",
+     "src": "dscf1134.jpg",
+     "thumb": "dscf1134-t.jpg",
      "w": 1517,
      "h": 2048,
      "alt": "Smiling man in a knit flat cap"
     },
     {
-     "src": "photos/dscf0885.jpg",
-     "thumb": "photos/dscf0885-t.jpg",
+     "src": "dscf0885.jpg",
+     "thumb": "dscf0885-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Woman with curly hair by a window"
     },
     {
-     "src": "photos/dscf1730-2.jpg",
-     "thumb": "photos/dscf1730-2-t.jpg",
+     "src": "dscf1730-2.jpg",
+     "thumb": "dscf1730-2-t.jpg",
      "w": 2048,
      "h": 1922,
      "alt": "Children gathered against a wooden wall"
     },
     {
-     "src": "photos/dscf1534-3.jpg",
-     "thumb": "photos/dscf1534-3-t.jpg",
+     "src": "dscf1534-3.jpg",
+     "thumb": "dscf1534-3-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Portrait adjusting sunglasses by the sea"
     },
     {
-     "src": "photos/dscf7109.jpg",
-     "thumb": "photos/dscf7109-t.jpg",
+     "src": "dscf7109.jpg",
+     "thumb": "dscf7109-t.jpg",
      "w": 1466,
      "h": 2200,
      "alt": "Two girls in party dresses"
     },
     {
-     "src": "photos/dscf0880-3.jpg",
-     "thumb": "photos/dscf0880-3-t.jpg",
+     "src": "dscf0880-3.jpg",
+     "thumb": "dscf0880-3-t.jpg",
      "w": 1467,
      "h": 2200,
      "alt": "Man seated against a white door holding a bottle"
