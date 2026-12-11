@@ -79,6 +79,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .bar nav{display:flex;gap:24px;overflow-x:auto;font-size:16px;white-space:nowrap}
 .bar nav a{text-decoration:none;color:var(--soft);padding:6px 0}
 .bar nav a:hover,.bar nav a.cur{color:var(--ox)}
+.bar nav a{flex:none}.bar nav{scrollbar-width:none}.bar nav::-webkit-scrollbar{display:none}
+@media(max-width:700px){.bar b{display:none}.bar .wrap{padding:10px 16px}.bar nav{width:100%;gap:20px;font-size:15px}}
 </style>
 <div class="bar" id="bar"><div class="wrap"><b id="brandBar">The Unfortunate Artist</b><nav id="barNav"></nav></div></div>
 
