@@ -8,8 +8,8 @@
 <meta property="og:title" content="The Unfortunate Artist — Photography by Eaton Low">
 <meta property="og:description" content="Street fashion, candid moments, landscapes and portraits.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://eatonlow-cmd.github.io/portfolio/og.jpg">
-<meta property="og:url" content="https://eatonlow-cmd.github.io/portfolio/">
+<meta property="og:image" content="https://eatonlow-cmd.github.io/Portfolio/og.jpg">
+<meta property="og:url" content="https://eatonlow-cmd.github.io/Portfolio/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -110,8 +110,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .banner span{position:relative;display:block;margin-top:12px;font-style:italic;color:var(--ink)}
 .grid{columns:3;column-gap:6px;max-width:1600px;margin:0 auto}
 .grid button{display:block;width:100%;margin:0 0 6px;padding:0;break-inside:avoid;position:relative;overflow:hidden;background:var(--paper)}
-.grid img{display:block;width:100%;height:auto;opacity:0;transform:scale(1.015);transition:opacity .9s ease,transform 1.2s ease}
-.grid img.in{opacity:1;transform:none}
+.grid img{display:block;width:100%;height:auto;transition:transform 1.2s ease}
 .grid button:hover img{transform:scale(1.02)}
 .ph{display:grid;place-items:center;color:var(--soft);font-style:italic;font-size:15px;background:linear-gradient(160deg,var(--paper),color-mix(in srgb,var(--paper) 70%,var(--line)))}
 .sample{text-align:center;color:var(--soft);font-size:14px;font-style:italic;margin:14px 0 0}
@@ -138,11 +137,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <footer class="colophon"><span id="copy">© Eaton Low · The Unfortunate Artist</span><a href="#top">Back to top ↑</a></footer>
 
 <style>
-.lb{position:fixed;inset:0;z-index:50;background:rgba(10,9,8,.97);display:none;grid-template-rows:auto minmax(0,1fr) auto;color:#efe9df}
+.lb{position:fixed;inset:0;z-index:50;background:#0a0908;display:none;grid-template-rows:auto minmax(0,1fr) auto;color:#efe9df;height:100vh;height:100dvh;overflow:hidden}
 .lb.open{display:grid}
 .lb-top,.lb-bot{display:flex;justify-content:space-between;align-items:center;padding:14px max(3vw,14px);font-size:15px;color:#b7aea3}
-.lb-stage{display:grid;place-items:center;padding:0 clamp(8px,6vw,96px);position:relative}
-.lb-stage img,.lb-stage .ph{max-width:100%;max-height:100%;object-fit:contain}
+.lb-stage{display:flex;align-items:center;justify-content:center;padding:0 clamp(8px,6vw,96px);position:relative;min-height:0;overflow:hidden}
+.lb-stage img,.lb-stage .ph{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100vh - 120px);max-height:calc(100dvh - 120px);object-fit:contain}
 .lb-stage .ph{width:min(70vw,640px);aspect-ratio:4/5;background:#1d1a18;color:#8a8178}
 .lb button{min-width:44px;min-height:44px;font-size:15px;color:#efe9df}
 .lb .nav{position:absolute;top:50%;transform:translateY(-50%);font-size:34px;font-family:"Cormorant Garamond",serif;opacity:.7}
@@ -196,8 +195,6 @@ function render(d){
   const ig=safe(d.instagram);if(ig&&ig.startsWith("https://"))links.push(`<a href="${esc(ig)}" target="_blank" rel="noopener">Instagram</a>`);
   if(links.length)$("#links").innerHTML=links.join("");
 
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const im=e.target;if(im.complete)im.classList.add("in");else im.onload=()=>im.classList.add("in");io.unobserve(im)}}),{rootMargin:"120px"});
-  document.querySelectorAll(".grid img").forEach(im=>io.observe(im));
   spy();
 }
 
@@ -215,7 +212,7 @@ function show(k){
   cur=(k+flat.length)%flat.length;const p=flat[cur];
   const st=$("#lbStage");st.querySelectorAll("img,.ph").forEach(n=>n.remove());
   const s=safe(p.src);
-  if(s){const im=document.createElement("img");im.src=s;im.alt=p.alt||p.album;st.prepend(im)}
+  if(s){const im=document.createElement("img");const t=safe(p.thumb);im.onerror=()=>{if(t&&im.src.indexOf(t)<0)im.src=t};im.src=s;im.alt=p.alt||p.album;st.prepend(im)}
   else{const d=document.createElement("div");d.className="ph";d.style.display="grid";d.style.placeItems="center";d.textContent="Photograph";st.prepend(d)}
   $("#lbAlbum").textContent=p.album;
   $("#lbCount").textContent=(cur+1)+" / "+flat.length;
