@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Unfortunate Artist — Photography by Eaton Low</title>
+<meta name="description" content="Photography by Eaton Low (The Unfortunate Artist): street fashion, candid moments, landscapes and portraits from Ithaca, NY and Guyana.">
+<meta property="og:title" content="The Unfortunate Artist — Photography by Eaton Low">
+<meta property="og:description" content="Street fashion, candid moments, landscapes and portraits.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://eatonlow-cmd.github.io/portfolio/og.jpg">
+<meta property="og:url" content="https://eatonlow-cmd.github.io/portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, unhurried, gallery-grade; the photographs speak.
+   IDEA: a fine-art monograph — cover plate, then chapters of plates.
+   PICTURE: full-bleed cover photo under a deep veil, title set like a book cover.
+   COLOUR + TYPE: ivory paper, near-black ink, oxblood accent; Cormorant Garamond display, EB Garamond text.
+   LAYOUT: cover, intro, chapter index, chapters (banner + masonry), contact, colophon. */
+:root{color-scheme:light dark;--bg:light-dark(#f3efe8,#100e0d);--paper:light-dark(#ebe5db,#1a1715);--ink:light-dark(#1b1816,#ece6dc);--soft:light-dark(#6d655d,#a69d92);--line:light-dark(#d6cdc0,#2e2925);--ox:light-dark(#5b1e1e,#c98f86);--night:#0d0b0a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;margin:0;line-height:1.05;text-wrap:balance}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:1px solid var(--ox);outline-offset:4px}
+.band{padding:clamp(56px,8vw,120px) max(5vw,18px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.cover{position:relative;height:100svh;min-height:560px;background:var(--night);color:#f4efe7;display:grid;place-items:center;text-align:center;overflow:hidden}
+.cover-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;opacity:0;transition:opacity 1.6s ease}
+.cover-img.on{opacity:1}
+.cover-ph{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%,#2a2522 0%,#141110 55%,#090807 100%)}
+.cover-ph::after{content:"";position:absolute;inset:0;opacity:.18;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,7,6,.55) 0%,rgba(8,7,6,.25) 40%,rgba(8,7,6,.7) 100%)}
+.cover-top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px max(4vw,18px);font-size:15px;color:rgba(244,239,231,.82)}
+.cover-top nav{display:flex;gap:26px;flex-wrap:wrap}
+.cover-top a{text-decoration:none}
+.cover-top a:hover{color:#fff}
+.cover-in{position:relative;padding:0 18px}
+.cover h1{font-size:clamp(46px,9vw,124px);text-transform:uppercase;letter-spacing:.06em;font-weight:500;line-height:.95}
+.rule{width:64px;height:1px;background:rgba(244,239,231,.6);margin:28px auto}
+.cover p{margin:0;font-size:18px;font-style:italic;color:rgba(244,239,231,.86)}
+.down{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);width:44px;height:64px;display:grid;place-items:center;color:#f4efe7}
+.down svg{width:14px;height:56px}
+@media(max-width:600px){.cover-top nav{display:none}}
+</style>
+<header class="cover" id="top">
+  <div class="cover-ph" id="coverPh"></div>
+  <img class="cover-img" id="coverImg" alt="">
+  <div class="veil"></div>
+  <div class="cover-top">
+    <span id="brandTop">The Unfortunate Artist</span>
+    <nav id="topNav"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </div>
+  <div class="cover-in">
+    <h1 id="coverTitle">The Unfortunate Artist</h1>
+    <div class="rule"></div>
+    <p id="tagline">Photography by Eaton Low — Ithaca, New York</p>
+  </div>
+  <a class="down" href="#about" aria-label="Scroll to work"><svg viewBox="0 0 14 56" fill="none" stroke="currentColor" stroke-width="1"><path d="M7 0v54M1 48l6 6 6-6"/></svg></a>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transform:translateY(-100%);transition:transform .4s ease}
+.bar.show{transform:none}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(4vw,18px);max-width:none}
+.bar b{font:500 22px/1 "Cormorant Garamond",serif}
+.bar nav{display:flex;gap:24px;overflow-x:auto;font-size:16px;white-space:nowrap}
+.bar nav a{text-decoration:none;color:var(--soft);padding:6px 0}
+.bar nav a:hover,.bar nav a.cur{color:var(--ox)}
+</style>
+<div class="bar" id="bar"><div class="wrap"><b id="brandBar">The Unfortunate Artist</b><nav id="barNav"></nav></div></div>
+
+<style>
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(28px,6vw,96px);align-items:end}
+.intro h2{font-size:clamp(34px,4.6vw,52px);font-style:italic}
+.intro p{margin:0;font-size:19px;color:var(--soft);max-width:60ch}
+.index{list-style:none;margin:clamp(48px,6vw,80px) 0 0;padding:0;border-top:1px solid var(--line)}
+.index a{display:grid;grid-template-columns:4ch minmax(0,1fr) auto;gap:20px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .35s ease,color .35s}
+.index a:hover{color:var(--ox);padding-left:12px}
+.index .t{font:400 clamp(28px,3.4vw,42px)/1.1 "Cormorant Garamond",serif}
+.index .n,.index .m{color:var(--soft);font-size:15px;white-space:nowrap}
+@media(max-width:700px){.intro .wrap{grid-template-columns:1fr}.index a{grid-template-columns:minmax(0,1fr) auto}.index .n{display:none}}
+</style>
+<section class="band intro" id="about">
+  <div class="wrap">
+    <h2>Pictures of people, made slowly and kept honestly.</h2>
+    <p id="intro"></p>
+  </div>
+  <div class="wrap"><ol class="index" id="work"></ol></div>
+</section>
+
+<style>
+.chapter{padding:0 max(2vw,8px) clamp(64px,8vw,120px)}
+.banner{position:relative;height:clamp(240px,38vw,460px);margin:0 auto clamp(14px,2vw,22px);max-width:1600px;overflow:hidden;display:grid;place-items:center;text-align:center;background:var(--paper)}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner .wash{position:absolute;inset:0;background:color-mix(in srgb,var(--bg) 48%,transparent)}
+.banner h2{position:relative;font-size:clamp(38px,6vw,76px);text-transform:uppercase;letter-spacing:.05em;color:var(--ox);font-weight:500}
+.banner span{position:relative;display:block;margin-top:12px;font-style:italic;color:var(--ink)}
+.grid{columns:3;column-gap:6px;max-width:1600px;margin:0 auto}
+.grid button{display:block;width:100%;margin:0 0 6px;padding:0;break-inside:avoid;position:relative;overflow:hidden;background:var(--paper)}
+.grid img{display:block;width:100%;height:auto;opacity:0;transform:scale(1.015);transition:opacity .9s ease,transform 1.2s ease}
+.grid img.in{opacity:1;transform:none}
+.grid button:hover img{transform:scale(1.02)}
+.ph{display:grid;place-items:center;color:var(--soft);font-style:italic;font-size:15px;background:linear-gradient(160deg,var(--paper),color-mix(in srgb,var(--paper) 70%,var(--line)))}
+.sample{text-align:center;color:var(--soft);font-size:14px;font-style:italic;margin:14px 0 0}
+@media(max-width:900px){.grid{columns:2}}
+@media(max-width:520px){.grid{columns:1}}
+</style>
+<main id="chapters"></main>
+
+<style>
+.contact{background:var(--night);color:#efe9df;text-align:center}
+.contact h2{font-size:clamp(38px,5.4vw,64px);font-style:italic}
+.contact p{color:#b7aea3;margin:18px auto 34px;max-width:52ch}
+.links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.links a,.links span{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border:1px solid rgba(239,233,223,.35);text-decoration:none;font-size:16px;letter-spacing:.02em;transition:background .3s,color .3s}
+.links a:hover{background:#efe9df;color:#100e0d}
+.colophon{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:26px max(4vw,18px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+.colophon a{text-decoration:none}
+</style>
+<section class="band contact" id="contact">
+  <h2>Commissions &amp; collaborations</h2>
+  <p>Portraits, editorial and brand work. Write with a few lines about the idea, the place and the date.</p>
+  <div class="links" id="links"><span>Contact details coming soon</span></div>
+</section>
+<footer class="colophon"><span id="copy">© Eaton Low · The Unfortunate Artist</span><a href="#top">Back to top ↑</a></footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,9,8,.97);display:none;grid-template-rows:auto minmax(0,1fr) auto;color:#efe9df}
+.lb.open{display:grid}
+.lb-top,.lb-bot{display:flex;justify-content:space-between;align-items:center;padding:14px max(3vw,14px);font-size:15px;color:#b7aea3}
+.lb-stage{display:grid;place-items:center;padding:0 clamp(8px,6vw,96px);position:relative}
+.lb-stage img,.lb-stage .ph{max-width:100%;max-height:100%;object-fit:contain}
+.lb-stage .ph{width:min(70vw,640px);aspect-ratio:4/5;background:#1d1a18;color:#8a8178}
+.lb button{min-width:44px;min-height:44px;font-size:15px;color:#efe9df}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%);font-size:34px;font-family:"Cormorant Garamond",serif;opacity:.7}
+.lb .nav:hover{opacity:1}
+.lb .prev{left:max(1vw,4px)}.lb .next{right:max(1vw,4px)}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="lb-top"><span id="lbAlbum"></span><button id="lbClose" aria-label="Close">Close ✕</button></div>
+  <div class="lb-stage" id="lbStage"><button class="nav prev" id="lbPrev" aria-label="Previous">‹</button><button class="nav next" id="lbNext" aria-label="Next">›</button></div>
+  <div class="lb-bot"><span id="lbCount"></span><span>← → to browse · Esc to close</span></div>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>{u=String(u||"");return /^(https:\/\/|\/_blob\/|[\w\-./]+$)/.test(u)&&!u.startsWith("//")&&!/^javascript:/i.test(u)?u:""};
+const SAMPLE_RATIOS=[1.25,1.5,.8,1.33,1.5,1.25,.75,1.5,1.2];
+let site=null,flat=[],cur=0;
+
+function sampleAlbum(a){return SAMPLE_RATIOS.map(r=>({src:"",ratio:r,ph:true}))}
+
+function render(d){
+  site=d;
+  const brand=d.brand||"Portfolio";
+  for(const id of ["brandTop","coverTitle","brandBar"])$("#"+id).textContent=brand;
+  $("#tagline").textContent=d.tagline||"";
+  $("#intro").textContent=d.intro||"";
+  $("#copy").textContent="© "+new Date().getFullYear()+" "+(d.photographer?d.photographer+" · ":"")+brand;
+  const c=safe(d.cover);
+  if(c){const im=$("#coverImg");im.onload=()=>im.classList.add("on");im.src=c}
+
+  const albums=(d.albums||[]).map(a=>({...a,list:(a.photos&&a.photos.length)?a.photos:sampleAlbum(a),isSample:!(a.photos&&a.photos.length)}));
+  flat=[];
+  $("#work").innerHTML=albums.map((a,i)=>`<li><a href="#${esc(a.id)}"><span class="n">${String(i+1).padStart(2,"0")}</span><span class="t">${esc(a.title)}</span><span class="m">${esc(a.place||"")} · ${a.isSample?"coming soon":a.list.length+" photographs"}</span></a></li>`).join("");
+  $("#barNav").innerHTML=albums.map(a=>`<a href="#${esc(a.id)}">${esc(a.title)}</a>`).join("")+`<a href="#contact">Contact</a>`;
+
+  $("#chapters").innerHTML=albums.map(a=>{
+    const bsrc=safe(a.cover)||safe(a.list.find(p=>p.src)?.src);
+    const tiles=a.list.map(p=>{
+      const k=flat.push({...p,album:a.title})-1;
+      const s=safe(p.thumb)||safe(p.src);
+      return s?`<button data-k="${k}" aria-label="Open photo ${k+1}"><img loading="lazy" decoding="async" src="${esc(s)}" alt="${esc(p.alt||a.title)}"${p.w&&p.h?` width="${+p.w}" height="${+p.h}"`:""}></button>`
+              :`<button data-k="${k}" aria-label="Placeholder photo"><div class="ph" style="aspect-ratio:1/${+p.ratio||1.25}">Photograph</div></button>`;
+    }).join("");
+    return `<section class="chapter" id="${esc(a.id)}"><div class="banner">${bsrc?`<img src="${esc(bsrc)}" alt="" loading="lazy" style="object-position:${esc(/^[\d.% a-z]+$/.test(a.coverPos||"")?a.coverPos:"50% 50%")}">`:""}<div class="wash"></div><div><h2>${esc(a.title)}</h2><span>${esc(a.place||"")}</span></div></div><div class="grid">${tiles}</div>${a.isSample?`<p class="sample">Placeholder frames — your photographs go here.</p>`:""}</section>`;
+  }).join("");
+
+  const links=[];
+  if(d.email)links.push(`<a href="mailto:${esc(d.email)}">${esc(d.email)}</a>`);
+  const ig=safe(d.instagram);if(ig&&ig.startsWith("https://"))links.push(`<a href="${esc(ig)}" target="_blank" rel="noopener">Instagram</a>`);
+  if(links.length)$("#links").innerHTML=links.join("");
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const im=e.target;if(im.complete)im.classList.add("in");else im.onload=()=>im.classList.add("in");io.unobserve(im)}}),{rootMargin:"120px"});
+  document.querySelectorAll(".grid img").forEach(im=>io.observe(im));
+  spy();
+}
+
+function spy(){
+  const secs=[...document.querySelectorAll(".chapter")];
+  const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll("#barNav a").forEach(a=>a.classList.toggle("cur",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+  secs.forEach(s=>so.observe(s));
+}
+
+const coverObs=new IntersectionObserver(([e])=>$("#bar").classList.toggle("show",!e.isIntersecting),{threshold:.02});
+coverObs.observe($("#top"));
+
+function show(k){
+  if(!flat.length)return;
+  cur=(k+flat.length)%flat.length;const p=flat[cur];
+  const st=$("#lbStage");st.querySelectorAll("img,.ph").forEach(n=>n.remove());
+  const s=safe(p.src);
+  if(s){const im=document.createElement("img");im.src=s;im.alt=p.alt||p.album;st.prepend(im)}
+  else{const d=document.createElement("div");d.className="ph";d.style.display="grid";d.style.placeItems="center";d.textContent="Photograph";st.prepend(d)}
+  $("#lbAlbum").textContent=p.album;
+  $("#lbCount").textContent=(cur+1)+" / "+flat.length;
+}
+function open(k){show(k);$("#lb").classList.add("open");document.body.style.overflow="hidden";$("#lbClose").focus()}
+function close(){$("#lb").classList.remove("open");document.body.style.overflow=""}
+$("#chapters").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b)open(+b.dataset.k)});
+$("#lbClose").onclick=close;$("#lbPrev").onclick=()=>show(cur-1);$("#lbNext").onclick=()=>show(cur+1);
+$("#lb").addEventListener("click",e=>{if(e.target.id==="lbStage")close()});
+document.addEventListener("keydown",e=>{if(!$("#lb").classList.contains("open"))return;if(e.key==="Escape")close();if(e.key==="ArrowRight")show(cur+1);if(e.key==="ArrowLeft")show(cur-1)});
+let tx=0;$("#lb").addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});
+$("#lb").addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))});
+
+const FALLBACK={brand:"The Unfortunate Artist",tagline:"Photography — Ithaca, New York",intro:"Portraits, street fashion and documentary work.",albums:[{id:"street-fashion",title:"Street Fashion",place:"Ithaca, NY",photos:[]},{id:"impact",title:"Impact",place:"Guyana",photos:[]}]};
+fetch("photos.json",{cache:"no-store"}).then(r=>r.ok?r.json():FALLBACK).then(render).catch(()=>render(FALLBACK));
+}
+</script>
+</body>
+</html>
