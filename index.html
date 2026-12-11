@@ -140,8 +140,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .lb{position:fixed;inset:0;z-index:50;background:#0a0908;display:none;grid-template-rows:auto minmax(0,1fr) auto;color:#efe9df;height:100vh;height:100dvh;overflow:hidden}
 .lb.open{display:grid}
 .lb-top,.lb-bot{display:flex;justify-content:space-between;align-items:center;padding:14px max(3vw,14px);font-size:15px;color:#b7aea3}
-.lb-stage{display:flex;align-items:center;justify-content:center;padding:0 clamp(8px,6vw,96px);position:relative;min-height:0;overflow:hidden}
-.lb-stage img,.lb-stage .ph{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100vh - 120px);max-height:calc(100dvh - 120px);object-fit:contain}
+.lb-stage{position:relative;min-height:0;overflow:hidden}
+.lb-stage img,.lb-stage .ph{position:absolute;top:0;bottom:0;left:clamp(0px,5vw,80px);right:clamp(0px,5vw,80px);width:auto;height:100%;max-width:none;object-fit:contain;margin:0}
+.lb-stage img{width:calc(100% - 2*clamp(0px,5vw,80px))}
+.lb .nav{z-index:2;text-shadow:0 1px 6px #000}
 .lb-stage .ph{width:min(70vw,640px);aspect-ratio:4/5;background:#1d1a18;color:#8a8178}
 .lb button{min-width:44px;min-height:44px;font-size:15px;color:#efe9df}
 .lb .nav{position:absolute;top:50%;transform:translateY(-50%);font-size:34px;font-family:"Cormorant Garamond",serif;opacity:.7}
@@ -227,7 +229,7 @@ let tx=0;$("#lb").addEventListener("touchstart",e=>tx=e.touches[0].clientX,{pass
 $("#lb").addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))});
 
 const FALLBACK={brand:"The Unfortunate Artist",tagline:"Photography — Ithaca, New York",intro:"Portraits, street fashion and documentary work.",albums:[{id:"street-fashion",title:"Street Fashion",place:"Ithaca, NY",photos:[]},{id:"impact",title:"Impact",place:"Guyana",photos:[]}]};
-fetch("photos.json",{cache:"no-store"}).then(r=>r.ok?r.json():FALLBACK).then(render).catch(()=>render(FALLBACK));
+fetch("photos-2.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch("photos.json",{cache:"no-store"}).then(r=>r.ok?r.json():FALLBACK)).then(render).catch(()=>render(FALLBACK));
 }
 </script>
 </body>
